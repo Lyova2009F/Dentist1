@@ -5,7 +5,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  return {
+  return { 
+    base: '/Dentist1/',
     plugins: [
       react(),
       tailwindcss(),
