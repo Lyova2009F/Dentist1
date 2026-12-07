@@ -1,7 +1,7 @@
 import type { Doctor, SymptomPreset, ToothZone } from '../types/clinic';
 
-export const HERO_IMAGE = '/src/assets/images/hero_dental_atelier_1795029664048.jpg';
-export const HYGIENE_IMAGE = '/src/assets/images/service_hygiene_care_1795029665019.jpg';
+export const HERO_IMAGE = './src/assets/images/hero_dental_atelier_1795029664048.jpg';
+export const HYGIENE_IMAGE = './src/assets/images/service_hygiene_care_1795029665019.jpg';
 
 export const INITIAL_DOCTORS: Doctor[] = [
   {
@@ -11,7 +11,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     experience: '14 лет практики',
     cabinet: 'Кабинет 102',
     bio: 'Лечение под микроскопом, бережная реставрация эмали и снятие острой чувствительности без стресса.',
-    imageUrl: '/src/assets/images/doctor_portrait_1_1795029664896.jpg',
+    imageUrl: './src/assets/images/doctor_portrait_1_1795029664896.jpg',
     availableDays: ['mon', 'tue', 'wed', 'thu', 'fri', 'sat'],
     timeSlots: ['09:00', '10:30', '12:00', '14:30', '16:00', '17:30'],
   },
@@ -22,7 +22,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     experience: '16 лет практики',
     cabinet: 'Кабинет 204',
     bio: 'Атравматичное удаление, цифровая имплантация по 3D-шаблону и установка керамических коронок.',
-    imageUrl: '/src/assets/images/doctor_portrait_2_1795029665391.jpg',
+    imageUrl: './src/assets/images/doctor_portrait_2_1795029665391.jpg',
     availableDays: ['mon', 'tue', 'thu', 'fri', 'sat'],
     timeSlots: ['10:00', '11:30', '13:30', '15:00', '17:00', '18:30'],
   },
@@ -33,7 +33,7 @@ export const INITIAL_DOCTORS: Doctor[] = [
     experience: '9 лет практики',
     cabinet: 'Кабинет 105',
     bio: 'Выравнивание прикуса элайнерами, деликатное отбеливание и профессиональная гигиена AirFlow.',
-    imageUrl: '/src/assets/images/doctor_portrait_3_1795029665482.jpg',
+    imageUrl: './src/assets/images/doctor_portrait_3_1795029665482.jpg',
     availableDays: ['tue', 'wed', 'thu', 'fri', 'sat', 'sun'],
     timeSlots: ['09:30', '11:00', '13:00', '15:30', '17:00', '19:00'],
   },
